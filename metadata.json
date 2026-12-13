@@ -1,0 +1,8 @@
+{
+  "name": "Remix Coyb IPTV",
+  "description": "IBO Pro-inspired IPTV player for Xtream Codes and M3U playlists with an integrated Spotify, YouTube, and live radio music hub plus Android TV Downloader APK setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
